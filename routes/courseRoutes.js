@@ -1,0 +1,12 @@
+// routes/courseRoutes.js
+const express = require('express');
+const router = express.Router();
+const controller = require('../controllers/courseController');
+
+router.get('/', controller.getAll);
+router.get('/:id', controller.getOne);
+router.post('/', controller.create);
+router.put('/title/:title', controller.update); 
+router.delete('/:id', controller.remove);
+
+module.exports = router;
